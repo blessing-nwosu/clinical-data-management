@@ -1,0 +1,36 @@
+# Clinical Data Science – SQL & R Practice
+
+This repository contains my SQL and R programming exercises inspired by the **Clinical Data Science Specialization (University of Colorado, Coursera)**.  
+The focus is on working with electronic health record (EHR)–like data: querying with SQL, manipulating and joining tables in R, and producing reproducible reports with RMarkdown. 
+
+## Learning goals
+
+Based on the specialization, this project aims to help me:
+
+- Understand how clinical data are generated and structured in relational databases.
+- Practice **SQL** for:
+  - Selecting, filtering, and aggregating clinical data.
+  - Joining multiple tables (e.g. patients, admissions, diagnoses, lab results).
+  - Writing queries that respect time (encounter dates, event times).
+- Practice **R** for:
+  - Importing tables from SQL or CSV.
+  - Cleaning and transforming data (select, filter, mutate, join).
+  - Creating simple visualisations and summary tables.
+  - Writing **RMarkdown** reports combining text, code, and results.
+
+> Note: This repository uses **synthetic or de-identified sample data only**. Real clinical data (such as MIMIC-III or hospital EHRs) must never be committed to a public repository.
+
+## Repository structure
+
+- `sql/` – SQL scripts that practice querying EHR-style tables.
+- `r/` – R scripts for data import, cleaning, and analysis.
+- `rmarkdown/` – RMarkdown documents combining narrative, code, and output.
+- `data/` – Local data only (ignored by Git). See `data/README_DATA.md`.
+- `docs/` – Notes, learning log, and documentation.
+
+## Getting started
+
+1. Clone the repo:
+   ```bash
+   git clone https://github.com/blessing-nwosu/clinical-data-management.git
+   cd clinical-data-management
